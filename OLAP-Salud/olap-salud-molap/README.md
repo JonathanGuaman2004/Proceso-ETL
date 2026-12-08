@@ -622,11 +622,8 @@ _Nota: Elaboración propia con base en la guía de la práctica [1]._
 
 \[1\] Escuela Politécnica Nacional, "Guía para análisis OLAP en PostgreSQL: ROLAP y simulación MOLAP", Facultad de Ingeniería en Sistemas, 2026.
 
-\[2\] R. Kimball y M. Ross, *The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling*, 3.ª ed. Indianapolis, IN, EE. UU.: Wiley, 2013.
+\[2\] The PostgreSQL Global Development Group, "CREATE MATERIALIZED VIEW", *PostgreSQL 17 Documentation*, 2024. [En línea]. Disponible en: https://www.postgresql.org/docs/17/sql-creatematerializedview.html
 
-\[3\] The PostgreSQL Global Development Group, "CREATE MATERIALIZED VIEW", *PostgreSQL 17 Documentation*, 2024. [En línea]. Disponible en: https://www.postgresql.org/docs/17/sql-creatematerializedview.html
-
-\[4\] The PostgreSQL Global Development Group, "Window Functions", *PostgreSQL 17 Documentation*, 2024. [En línea]. Disponible en: https://www.postgresql.org/docs/17/tutorial-window.html
 
 ---
 
